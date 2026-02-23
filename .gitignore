@@ -1,0 +1,6 @@
+*.wav
+*.mp3
+temp.*
+voice_*
+backups/
+memory.json
